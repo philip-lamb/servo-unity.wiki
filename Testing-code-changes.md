@@ -25,6 +25,6 @@ setx RUST_BACKTRACE 1 /m
 Setx RUST_LOG debug /m
 ```
 5. Either: run project in Unity Editor (press play), or: build and run project standalone via Unity runtime.
-6. Afterwards, you can examine the Unity log, including plugin log output and stdout/stderr via either `%APPDATA%\Local\Unity\Editor\Editor.log` or `%APPDATA%\Local\Mozilla\ServoUnity\Player.log`.
+6. Afterwards, you can examine the Unity log, including plugin log output and stdout/stderr via either `%APPDATA%\Local\Unity\Editor\Editor.log` or `%APPDATA%\LocalLow\YOURORGNAME\ServoUnity\Player.log`.
 
 
