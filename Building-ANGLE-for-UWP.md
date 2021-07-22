@@ -1,6 +1,6 @@
-ANGLE on Windows UWP uses a custom-compiled NuGet ANGLE package.
+Servo for Unity on Windows UWP reuses Servo's custom-compiled NuGet ANGLE package. Thus, moving Servo for Unity to a new ANGLE version requires us to update the ANGLE package used by Servo itself. The package is a recent core ANGLE version with some patches (to enable mutexes on D3D11 surfaces).
 
-1. This is a recent core ANGLE version with some patches. To update the core version, first determine which version you want to update to. (Instructions at https://chromium.googlesource.com/angle/angle/+/HEAD/doc/ChoosingANGLEBranch.md recommend using OmahaProxy tool http://omahaproxy.appspot.com/ to find the Chromium version for a beta or stable release.)
+1. To update, first determine which version of ANGLE you want to update to. (Instructions at https://chromium.googlesource.com/angle/angle/+/HEAD/doc/ChoosingANGLEBranch.md recommend using OmahaProxy tool http://omahaproxy.appspot.com/ to find the Chromium version for a beta or stable release, and then find that branch in the ANGLE repo).
 2. Check out this branch from the core repo https://github.com/google/angle.git (e.g. chromium/nnnn where nnnn is the version number).  
 3. Add https://github.com/servo/ms-angle/ as a remote, and check out the most recent branch `servo-master-yyyy-mm-dd`.
 4. Add a new branch servo-master-yyyy-mm-dd with the current date and the previous one as root.
