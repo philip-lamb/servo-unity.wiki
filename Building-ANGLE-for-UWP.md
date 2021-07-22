@@ -15,7 +15,7 @@ target_cpu = "x64"
 is_component_build = false
 is_clang = false
 ```
-10 `gn args out`Release-x86`
+10 `gn args out\Release-x86`
 ```
 target_os = "winuwp"
 target_cpu = "x86"
