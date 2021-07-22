@@ -10,57 +10,57 @@ ANGLE on Windows UWP uses a custom-compiled NuGet ANGLE package.
 8. `gclient sync`
 9. `gn args out/Release-x64`
 ```
-    angle_is_uwp = true
-    is_component_build = false
-    target_cpu = "x64"
-    is_clang = false
+angle_is_winuwp = true
+is_component_build = false
+target_cpu = "x64"
+is_clang = false
 ```
 10 `gn args out/Release-x86`
 ```
-    angle_is_uwp = true
-    is_component_build = false
-    target_cpu = "x86"
-    is_clang = false
+angle_is_winuwp = true
+is_component_build = false
+target_cpu = "x86"
+is_clang = false
 ```
 11. gn args out/Release-arm64
 ```
-    angle_is_uwp = true
-    is_component_build = false
-    target_cpu = "arm64"
-    is_clang = false
+angle_is_winuwp = true
+is_component_build = false
+target_cpu = "arm64"
+is_clang = false
 ```
 12. gn args out/Debug-x64
 ```
-    angle_is_uwp = true
-    is_component_build = false
-    target_cpu = "x64"
-    is_clang = false
-    is_debug = true
+angle_is_winuwp = true
+is_component_build = false
+target_cpu = "x64"
+is_clang = false
+is_debug = true
 ```
 13. gn args out/Debug-x86
 ```
-    angle_is_uwp = true
-    is_component_build = false
-    target_cpu = "x86"
-    is_clang = false
-    is_debug = true
+angle_is_winuwp = true
+is_component_build = false
+target_cpu = "x86"
+is_clang = false
+is_debug = true
 ```
 14. gn args out/Debug-arm64
 ```
-    angle_is_uwp = true
-    is_component_build = false
-    target_cpu = "arm64"
-    is_clang = false
-    is_debug = true
+angle_is_winuwp = true
+is_component_build = false
+target_cpu = "arm64"
+is_clang = false
+is_debug = true
 ```
 15. Run the builds:
 ```
-    autoninja -C out/Release-x64
-    autoninja -C out/Release-x86
-    autoninja -C out/Release-arm64
-    autoninja -C out/Debug-x64
-    autoninja -C out/Debug-x86
-    autoninja -C out/Debug-arm64
+autoninja -C out/Release-x64
+autoninja -C out/Release-x86
+autoninja -C out/Release-arm64
+autoninja -C out/Debug-x64
+autoninja -C out/Debug-x86
+autoninja -C out/Debug-arm64
 ```
 16. Increment the version number in nuget/angle.nuspec
 17. Create packages:
