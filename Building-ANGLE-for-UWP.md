@@ -10,46 +10,46 @@ ANGLE on Windows UWP uses a custom-compiled NuGet ANGLE package.
 8. `gclient sync`
 9. `gn args out/Release-x64`
 ```
-angle_is_winuwp = true
-is_component_build = false
+target_os = "winuwp"
 target_cpu = "x64"
+is_component_build = false
 is_clang = false
 ```
 10 `gn args out/Release-x86`
 ```
-angle_is_winuwp = true
-is_component_build = false
+target_os = "winuwp"
 target_cpu = "x86"
+is_component_build = false
 is_clang = false
 ```
 11. gn args out/Release-arm64
 ```
-angle_is_winuwp = true
-is_component_build = false
+target_os = "winuwp"
 target_cpu = "arm64"
+is_component_build = false
 is_clang = false
 ```
 12. gn args out/Debug-x64
 ```
-angle_is_winuwp = true
-is_component_build = false
+target_os = "winuwp"
 target_cpu = "x64"
+is_component_build = false
 is_clang = false
 is_debug = true
 ```
 13. gn args out/Debug-x86
 ```
-angle_is_winuwp = true
-is_component_build = false
+target_os = "winuwp"
 target_cpu = "x86"
+is_component_build = false
 is_clang = false
 is_debug = true
 ```
 14. gn args out/Debug-arm64
 ```
-angle_is_winuwp = true
-is_component_build = false
+target_os = "winuwp"
 target_cpu = "arm64"
+is_component_build = false
 is_clang = false
 is_debug = true
 ```
