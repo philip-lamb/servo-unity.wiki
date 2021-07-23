@@ -62,8 +62,8 @@ autoninja -C out\Debug-x64
 autoninja -C out\Debug-x86
 autoninja -C out\Debug-arm64
 ```
-16. Increment the version number in nuget\angle.nuspec
-17. Create packages:
+16. Update the version number in nuget\angle.nuspec to match the version number of ANGLE itself. The version number major and minor can be found in `src\common\angle_version.h` and the patch number is taken from the macro `ANGLE_COMMIT_POSITION` defined in angle_commit.h which is generated during compilation, and which can be found under the build directory at path `gen\angle\angle_commit.h`.
+17. Create packages
 ```
 nuget pack nuget\angle.nuspec -Properties Configuration=Release
 nuget pack nuget\angle.nuspec -Properties Configuration=Debug -Suffix debug
