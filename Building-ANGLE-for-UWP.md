@@ -72,9 +72,9 @@ nuget pack nuget\angle.nuspec -Properties Configuration=Release
 nuget pack nuget\angle.nuspec -Properties Configuration=Debug -Suffix debug
 ```
 18. Test the package locally with a Servo build. To do this:
-    1. modify the file `support\hololens\ServoApp\packages.config`, editing the version field in the package ANGLE.WindowsStore.Servo.
-    2. place the package built above at some path, e.g. `C:\temp_packages`
-    3. Place this file into the root of Servo's directory, editing the path as necessary:
+    1. Modify the file `support\hololens\ServoApp\packages.config`, editing the version field in the package ANGLE.WindowsStore.Servo to match the value selected in step 16.
+    2. Place the package built above at some path, e.g. `C:\temp_packages`
+    3. Create a file named `NuGet.config` with the contents below, and place this file into the root of Servo's directory, editing the path as necessary:
     ```
     <?xml version="1.0" encoding="utf-8"?>
     <configuration>
