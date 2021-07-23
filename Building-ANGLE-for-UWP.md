@@ -71,6 +71,19 @@ autoninja -C out\Debug-arm64
 nuget pack nuget\angle.nuspec -Properties Configuration=Release
 nuget pack nuget\angle.nuspec -Properties Configuration=Debug -Suffix debug
 ```
+18. Test the package locally with a Servo build. To do this:
+    1. modify the file `support\hololens\ServoApp\packages.config`, editing the version field in the package ANGLE.WindowsStore.Servo.
+    2. place the package built above at some path, e.g. `C:\temp_packages`
+    3. Place this file into the root of Servo's directory, editing the path as necessary:
+    ```
+    <?xml version="1.0" encoding="utf-8"?>
+    <configuration>
+      <packageSources>
+        <add key="local" value="C:\temp_packages\" />
+      </packageSources>
+    </configuration>
+    ```
+    4. Build servo for UWP.
 18. Upload the resulting packages to https://www.nuget.org/packages/manage/upload
 19. Push to a new servo-master-YYYY-MM-DD branch
 
