@@ -8,12 +8,13 @@ Servo for Unity on Windows UWP reuses Servo's custom-compiled NuGet ANGLE packag
 6. Follow the instructions at https://chromium.googlesource.com/angle/angle/+/refs/heads/main/doc/DevSetup.md to set up Google's toolchain (gclient, ninja, etc).
 7. `python scripts\bootstap.py` -> creates `.gclient`.
 8. `gclient sync`
-9. `gn args out\Release-x64`
+9. `gn args out\Release-x64` (can be prefixed with `gn clean out\Release-x64` if rebuilding after a previous build).
 ```
 target_os = "winuwp"
 target_cpu = "x64"
 is_component_build = false
 is_clang = false
+is_debug = false
 ```
 10 `gn args out\Release-x86`
 ```
@@ -21,6 +22,7 @@ target_os = "winuwp"
 target_cpu = "x86"
 is_component_build = false
 is_clang = false
+is_debug = false
 ```
 11. `gn args out\Release-arm64`
 ```
@@ -28,6 +30,7 @@ target_os = "winuwp"
 target_cpu = "arm64"
 is_component_build = false
 is_clang = false
+is_debug = false
 ```
 12. `gn args out\Debug-x64`
 ```
